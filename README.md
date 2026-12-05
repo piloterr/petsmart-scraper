@@ -368,14 +368,14 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].rating` | number |  |
 | `results[].currency` | string |  |
 | `results[].in_stock` | boolean |  |
-| `results[].price_max` | object |  |
+| `results[].price_max` | null |  |
 | `results[].price_label` | string |  |
 | `results[].rating_count` | integer |  |
 | `results[].price_display` | string |  |
 | `results[].variant_count` | integer |  |
 | `results[].original_price` | number |  |
 | `results[].master_product_id` | string |  |
-| `results[].price_max_display` | object |  |
+| `results[].price_max_display` | null |  |
 | `results[].original_price_display` | string |  |
 | `pagination` | object |  |
 | `pagination.next` | string |  |
