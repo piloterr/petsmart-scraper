@@ -15,8 +15,8 @@ Use it for price monitoring, assortment tracking, competitor analysis, product r
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [PetSmart Product API](#petsmart-product-api) | `/v2/petsmart/product` | 1 | Read one PetSmart product URL, including the selected size, dollar price, flavor, and item number. |
-| [PetSmart Search API](#petsmart-search-api) | `/v2/petsmart/search` | 1 | Search PetSmart by keyword or search URL. Page through pet food, litter, and supplies with dollar prices. |
+| [PetSmart Product API](#petsmart-product-api) | `/v2/petsmart/product` | 100 | Read one PetSmart product URL, including the selected size, dollar price, flavor, and item number. |
+| [PetSmart Search API](#petsmart-search-api) | `/v2/petsmart/search` | 100 | Search PetSmart by keyword or search URL. Page through pet food, litter, and supplies with dollar prices. |
 
 ## Table of contents
 
@@ -49,7 +49,7 @@ pip install requests        # Python
 
 Read one PetSmart product URL, including the selected size, dollar price, flavor, and item number.
 
-`GET | POST https://api.piloterr.com/v2/petsmart/product` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/petsmart/product` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -226,7 +226,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Search PetSmart by keyword or search URL. Page through pet food, litter, and supplies with dollar prices.
 
-`GET | POST https://api.piloterr.com/v2/petsmart/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/petsmart/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -426,7 +426,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/petsmart/product` **1**, `/v2/petsmart/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/petsmart/product` **100**, `/v2/petsmart/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the PetSmart API return?
 
